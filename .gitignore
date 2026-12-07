@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.DS_Store
+*.class
+weather-geo-aggregator/output/
+test_output.json
+db.properties
+users.properties
+*.log
